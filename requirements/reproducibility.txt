@@ -1,8 +1,8 @@
 # Maintained direct dependency pins for the deterministic mechanism suite and
 # paper-analysis environment. Historical environment metadata remains in the
 # immutable evidence records.
-PyYAML==6.0.3
-cryptography==50.0.0
+PyYAML==6.0.4
+cryptography==50.0.2
 numpy==2.4.6
-pandas==3.0.5
-pytest==9.1.1
+pandas==3.1.1
+pytest==9.2.0
